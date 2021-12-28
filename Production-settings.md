@@ -123,3 +123,14 @@ It also requires the following ACL where `SITEMAPS-BUCKET-NAME` is the name of t
     ]
 }
 ```
+
+## Analytics
+
+railsdevs uses [Fathom](https://usefathom.com/ref/HBTNVR) for GDPR-compliant analytics. The sites keys are identified in `config/fathom.yml`.
+
+```
+# config/fathom.yml
+development: VSQTSUAQ
+test: XXXXXXXX
+production: CACNFAAN
+```
