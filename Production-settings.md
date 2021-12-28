@@ -130,6 +130,7 @@ railsdevs uses [Fathom](https://usefathom.com/ref/HBTNVR) for GDPR-compliant ana
 
 ```
 # config/fathom.yml
+
 development: VSQTSUAQ
 test: XXXXXXXX
 production: CACNFAAN
