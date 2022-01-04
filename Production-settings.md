@@ -34,6 +34,13 @@ mailgun:
   domain:
 ```
 
+Monitoring is provided by [Scout APM](https://scoutapm.com). Reach out to [support@scoutapm.com](mailto: support@scoutapm.com) for a free plan for open source apps.
+
+```
+scout:
+  key:
+```
+
 Stripe requires a few different keys, the credentials and the price for the business subscriptions. The signing secret is for webhooks. See the README for more information on Stripe.
 
 ```
