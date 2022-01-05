@@ -6,7 +6,8 @@ This page documents all monetary transactions associated with [railsdevs.com](ht
 | :--- | :--- | ---: | ---: | ---: | ---: |
 | Dec 21 | Business subscription (new) | $99 | $3.17 | $1.48 | $94.35
 | Dec 23 | Business subscription (new) | $99 | $3.17 | $1.48 | $94.35
-| **Total** | | **$198** | | | **$188.70** |
+| Jan 5 | Business subscription (new) | $99 | $3.17 | $1.48 | $94.35
+| **Total** | | **$297** | | | **$283.05** |
 
 ### Expenses
 
@@ -27,4 +28,5 @@ This page documents all monetary transactions associated with [railsdevs.com](ht
 | October | $0 | $49 | -$49 |
 | November | $0 | $264 | -$283 |
 | December | $188.70 | $20.59 | $168.11 |
-| **Total** | | | -$163.89 |
+| January | $94.35 | $0 | $94.35 |
+| **Total** | | | -$69.54 |
