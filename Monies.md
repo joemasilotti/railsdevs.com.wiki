@@ -19,7 +19,8 @@ This page documents all monetary transactions associated with [railsdevs.com](ht
 | Nov 13 | Purchase `railsdevs.com` | $250 |
 | Dec 1 | Heroku (prorated) | $6.59
 | Dec 12 | [Fathom analytics](https://usefathom.com/ref/HBTNVR) monthly | $14 |
-| **Total** | | **$352.59** |
+| Jan 1 | Heroku | $12.09
+| **Total** | | **$364.68** |
 
 ### Profit/loss
 
@@ -28,5 +29,5 @@ This page documents all monetary transactions associated with [railsdevs.com](ht
 | October | $0 | $49 | -$49 |
 | November | $0 | $264 | -$283 |
 | December | $188.70 | $20.59 | $168.11 |
-| January | $94.35 | $0 | $94.35 |
-| **Total** | | | -$69.54 |
+| January | $94.35 | $12.09 | $82.26 |
+| **Total** | | | -$82.26 |
