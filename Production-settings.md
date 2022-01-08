@@ -100,6 +100,11 @@ It also requires some CORS configuration for direct uploads, copied from the [Ac
 ]
 ```
 
+## Background jobs
+
+1. `bundle exec rake sitemap:refresh` - daily at 12:00 AM UTC
+1. `bundle exec rake developers:utc_offset` - daily at 5:00 AM UTC
+
 ## Sitemap hosting on S3
 
 A second bucket is used for sitemaps, only. This bucket has public access enabled so Google and other search engines can fetch without authorization. On S3, this means disabling all "Block public access" settings.
