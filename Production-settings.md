@@ -41,7 +41,7 @@ scout:
   key:
 ```
 
-Stripe requires a few different keys, the credentials and the price for the business subscriptions. The signing secret is for webhooks. See the README for more information on Stripe.
+Stripe requires a few different keys, the credentials and the price for the business subscriptions. The signing secret is for webhooks. See below for more information on setting up Stripe.
 
 ```
 stripe:
@@ -147,3 +147,11 @@ development: VSQTSUAQ
 test: XXXXXXXX
 production: CACNFAAN
 ```
+
+## Stripe
+
+A few settings need to be configured in [Stripe](https://stripe.com) for payments to work.
+
+1. A product - railsdevs names this "Business subscription"
+1. A recurring price for the product - railsdevs sets this to $99/mo to match the copy on `/pricing`
+1. All the [webhooks Pay requires](https://github.com/pay-rails/pay/blob/master/docs/stripe/5_webhooks.md), sent to `/pay/webhooks/stripe`
