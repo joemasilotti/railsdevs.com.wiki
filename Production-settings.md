@@ -104,6 +104,8 @@ It also requires some CORS configuration for direct uploads, copied from the [Ac
 
 1. `bundle exec rake sitemap:refresh` - daily at 12:00 AM UTC
 1. `bundle exec rake developers:utc_offset` - daily at 5:00 AM UTC
+1. `bundle exec rake developer_digest:daily` - daily at 2:00 PM UTC
+1. `bundle exec rake developer_digest:weekly ` - daily at 2:00 PM UTC
 
 ## Sitemap hosting on S3
 
