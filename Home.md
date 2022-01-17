@@ -1,6 +1,1 @@
-Welcome to the [railsdevs.com](https://railsdevs.com) wiki!
-
-### Links
-
-* [Monies](Monies)
-* [Production settings](Production-settings)
+The wiki has moved to the `docs/` folder of the repo and is hosted here ➡️ https://joemasilotti.github.io/railsdevs.com/
